@@ -173,6 +173,13 @@
       "changeable": 1
     },
     {
+      "key": "红果短剧",
+      "name": "红果 • 短剧",
+      "type": 3,
+      "api": "./py/红果短剧.py",
+      "genre": "shortdrama"
+    },
+    {
       "key": "热播影视",
       "name": "热播 • APP",
       "type": 3,
