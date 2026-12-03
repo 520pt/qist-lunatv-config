@@ -64,12 +64,12 @@
       },
       {
         "url": "https://raw.githubusercontent.com/smallmain/moontv-aggr-config/main/full-plus18.txt",
-        "api_site": 97,
+        "api_site": 96,
         "added": 7,
-        "duplicates": 90
+        "duplicates": 89
       }
     ],
-    "skipped_duplicates": 256,
+    "skipped_duplicates": 255,
     "failed": [
       {
         "url": "https://raw.githubusercontent.com/netput-web/LunaTV-config/main/LunaTV-config.txt",
