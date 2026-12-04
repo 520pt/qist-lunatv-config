@@ -788,14 +788,20 @@
     },
     "site_48": {
       "name": "🎬立播4K",
-      "api": "https://www.libvio.to",
-      "detail": "https://www.libvio.to",
+      "api": "https://libvio.host",
+      "detail": "https://libvio.host",
       "_tvbox": {
         "key": "立播",
         "name": "立播 • 4K",
         "type": 3,
         "api": "csp_Libvio",
-        "ext": "https://www.libvio.to",
+        "ext": {
+          "site": [
+            "https://libvio.host",
+            "https://www.libvio.to",
+            "https://libviobd.com"
+          ]
+        },
         "compatible": false
       }
     },
