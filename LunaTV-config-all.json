@@ -3,14 +3,14 @@
   "api_site": {
     "drpy_js": {
       "name": "🎬豆瓣",
-      "api": "./lib/drpy2.min.js",
+      "api": "./js/豆瓣.dual.js",
       "detail": "",
       "_tvbox": {
         "key": "drpy_js_豆瓣",
         "name": "搜索 • 豆瓣",
         "type": 3,
-        "api": "./lib/drpy2.min.js",
-        "ext": "./js/drpy.js",
+        "api": "./js/豆瓣.dual.js",
+        "ext": null,
         "compatible": false
       }
     },
@@ -55,14 +55,14 @@
     },
     "site_5": {
       "name": "🎬新闪雷MP4",
-      "api": "./lib/drpy2.min.js",
+      "api": "./js/新闪雷.dual.js",
       "detail": "",
       "_tvbox": {
         "key": "新闪雷",
         "name": "新闪雷 • MP4",
         "type": 3,
-        "api": "./lib/drpy2.min.js",
-        "ext": "./js/新闪雷.js",
+        "api": "./js/新闪雷.dual.js",
+        "ext": null,
         "compatible": false
       }
     },
@@ -1223,8 +1223,8 @@
     },
     "site_79": {
       "name": "🎬荐片磁力",
-      "api": "https://www.whhyn.com",
-      "detail": "https://www.whhyn.com",
+      "api": "https://www.zxfmj.com",
+      "detail": "https://www.zxfmj.com",
       "_tvbox": {
         "key": "荐片",
         "name": "荐片 • 磁力",
@@ -1232,7 +1232,6 @@
         "api": "csp_JianPian",
         "ext": {
           "site": [
-            "https://www.whhyn.com",
             "https://www.zxfmj.com"
           ]
         },
@@ -1617,19 +1616,6 @@
       }
     },
     "site_109": {
-      "name": "🎬童趣儿童",
-      "api": "csp_TongQu",
-      "detail": "",
-      "_tvbox": {
-        "key": "童趣",
-        "name": "童趣 • 儿童",
-        "type": 3,
-        "api": "csp_TongQu",
-        "ext": null,
-        "compatible": false
-      }
-    },
-    "site_110": {
       "name": "🎬兔小贝儿童",
       "api": "csp_TuXiaoBei",
       "detail": "",
@@ -1642,7 +1628,7 @@
         "compatible": false
       }
     },
-    "site_111": {
+    "site_110": {
       "name": "🎬贝乐虎儿童",
       "api": "csp_BeiLeHu",
       "detail": "",
@@ -1655,7 +1641,7 @@
         "compatible": false
       }
     },
-    "site_112": {
+    "site_111": {
       "name": "🎬哔哩音乐",
       "api": "http://127.0.0.1:9978/file/TVBox/bili_cookie.txt",
       "detail": "http://127.0.0.1:9978",
@@ -1671,7 +1657,7 @@
         "compatible": false
       }
     },
-    "site_113": {
+    "site_112": {
       "name": "🎬哔哩听书",
       "api": "http://127.0.0.1:9978/file/TVBox/bili_cookie.txt",
       "detail": "http://127.0.0.1:9978",
@@ -1687,7 +1673,7 @@
         "compatible": false
       }
     },
-    "site_114": {
+    "site_113": {
       "name": "🎬哔哩相声",
       "api": "http://127.0.0.1:9978/file/TVBox/bili_cookie.txt",
       "detail": "http://127.0.0.1:9978",
@@ -1703,7 +1689,7 @@
         "compatible": false
       }
     },
-    "site_115": {
+    "site_114": {
       "name": "🎬哔哩小品",
       "api": "http://127.0.0.1:9978/file/TVBox/bili_cookie.txt",
       "detail": "http://127.0.0.1:9978",
@@ -1719,7 +1705,7 @@
         "compatible": false
       }
     },
-    "site_116": {
+    "site_115": {
       "name": "🎬哔哩戏曲",
       "api": "http://127.0.0.1:9978/file/TVBox/bili_cookie.txt",
       "detail": "http://127.0.0.1:9978",
@@ -1735,7 +1721,7 @@
         "compatible": false
       }
     },
-    "site_117": {
+    "site_116": {
       "name": "🎬少儿教育",
       "api": "http://127.0.0.1:9978/file/TVBox/bili_cookie.txt",
       "detail": "http://127.0.0.1:9978",
@@ -1751,7 +1737,7 @@
         "compatible": false
       }
     },
-    "site_118": {
+    "site_117": {
       "name": "🎬小学课堂",
       "api": "http://127.0.0.1:9978/file/TVBox/bili_cookie.txt",
       "detail": "http://127.0.0.1:9978",
@@ -1767,7 +1753,7 @@
         "compatible": false
       }
     },
-    "site_119": {
+    "site_118": {
       "name": "🎬初中课堂",
       "api": "http://127.0.0.1:9978/file/TVBox/bili_cookie.txt",
       "detail": "http://127.0.0.1:9978",
@@ -1783,7 +1769,7 @@
         "compatible": false
       }
     },
-    "site_120": {
+    "site_119": {
       "name": "🎬高中课堂",
       "api": "http://127.0.0.1:9978/file/TVBox/bili_cookie.txt",
       "detail": "http://127.0.0.1:9978",
@@ -1799,7 +1785,7 @@
         "compatible": false
       }
     },
-    "site_121": {
+    "site_120": {
       "name": "🎬急救教学",
       "api": "csp_FirstAid",
       "detail": "",
@@ -1812,7 +1798,7 @@
         "compatible": false
       }
     },
-    "site_122": {
+    "site_121": {
       "name": "🎬养生知识",
       "api": "csp_YST",
       "detail": "",
@@ -1825,7 +1811,7 @@
         "compatible": false
       }
     },
-    "site_123": {
+    "site_122": {
       "name": "🎬电影天堂",
       "api": "http://caiji.dyttzyapi.com/api.php/provide/vod",
       "detail": "http://caiji.dyttzyapi.com",
@@ -1836,6 +1822,19 @@
         "api": "http://caiji.dyttzyapi.com/api.php/provide/vod",
         "ext": null,
         "compatible": true
+      }
+    },
+    "xkyk_4k_pan": {
+      "name": "🎬星光4K",
+      "api": "https://xkykmovie.com/api/maccms",
+      "detail": "https://xkykmovie.com",
+      "_tvbox": {
+        "key": "xkyk_4k_pan",
+        "name": "影视 • 星光4K[直连]",
+        "type": 1,
+        "api": "https://xkykmovie.com/api/maccms",
+        "ext": null,
+        "compatible": false
       }
     },
     "site_124": {
@@ -2035,14 +2034,14 @@
     },
     "drpy_js_360": {
       "name": "🎬官源360",
-      "api": "./lib/drpy2.min.js",
+      "api": "./js/360影视.dual.js",
       "detail": "",
       "_tvbox": {
         "key": "drpy_js_360影视",
         "name": "官源 • 360",
         "type": 3,
-        "api": "./lib/drpy2.min.js",
-        "ext": "./js/360影视.js",
+        "api": "./js/360影视.dual.js",
+        "ext": null,
         "compatible": false
       }
     },
