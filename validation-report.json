@@ -61,6 +61,46 @@
       "keyword": "斗罗",
       "results": 20,
       "playable": 20
+    },
+    {
+      "key": "api_juliang_live",
+      "name": "🎬巨量",
+      "api": "https://api.juliang.live/api/provide/vod",
+      "keyword": "斗罗",
+      "results": 20,
+      "playable": 20
+    },
+    {
+      "key": "api_wujinapi_com",
+      "name": "🎬无尽",
+      "api": "https://api.wujinapi.com/api.php/provide/vod",
+      "keyword": "斗罗",
+      "results": 20,
+      "playable": 20
+    },
+    {
+      "key": "caiji_moduapi_cc",
+      "name": "🎬魔都",
+      "api": "https://caiji.moduapi.cc/api.php/provide/vod",
+      "keyword": "斗罗",
+      "results": 19,
+      "playable": 19
+    },
+    {
+      "key": "360zy_com",
+      "name": "🎬360",
+      "api": "https://360zy.com/api.php/provide/vod",
+      "keyword": "斗罗",
+      "results": 20,
+      "playable": 20
+    },
+    {
+      "key": "api_zuidapi_com",
+      "name": "🎬最大",
+      "api": "https://api.zuidapi.com/api.php/provide/vod",
+      "keyword": "斗罗",
+      "results": 20,
+      "playable": 20
     }
   ],
   "unsupported": [
@@ -77,31 +117,13 @@
       "error": "仙逆: JSONDecodeError: Expecting value: line 1 column 1 (char 0)"
     },
     {
-      "key": "wolongzyw_com",
-      "name": "🎬卧龙资源",
-      "api": "https://wolongzyw.com/api.php/provide/vod",
-      "error": "仙逆: JSONDecodeError: Expecting value: line 1 column 1 (char 0)"
-    },
-    {
       "key": "154_219_117_232_9981",
       "name": "🎬建安",
       "api": "http://154.219.117.232:9981/jacloudapi.php/provide/vod",
       "error": "仙逆: list=20, playable_m3u8=0"
-    },
-    {
-      "key": "zy_jinchancaiji_com",
-      "name": "🎬金蝉",
-      "api": "https://zy.jinchancaiji.com/api.php/provide/vod",
-      "error": "仙逆: URLError: <urlopen error [Errno -2] Name or service not known>"
-    },
-    {
-      "key": "vs_okcdn100_top",
-      "name": "🎬小绵阳",
-      "api": "https://vs.okcdn100.top/api.php/provide/vod",
-      "error": "仙逆: HTTPError: HTTP Error 404: Not Found"
     }
   ],
-  "candidate_count": 13,
-  "supported_count": 7,
-  "live_count": 3
+  "candidate_count": 15,
+  "supported_count": 12,
+  "live_count": 5
 }
