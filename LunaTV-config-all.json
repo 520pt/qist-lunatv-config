@@ -310,15 +310,15 @@
     },
     "site_23": {
       "name": "🎬师兄APP",
-      "api": "http://app2.dsx.ac/ndsx.php",
-      "detail": "http://app2.dsx.ac",
+      "api": "http://appp.dsx.ac/ndsx.php",
+      "detail": "http://appp.dsx.ac",
       "_tvbox": {
         "key": "师兄",
         "name": "师兄 • APP",
         "type": 3,
         "api": "csp_AppV7",
         "ext": {
-          "host": "http://app2.dsx.ac/ndsx.php",
+          "host": "http://appp.dsx.ac/ndsx.php",
           "version": "4.0.6",
           "version_number": "4006",
           "pk_id": "com.qdsj.zxt.hzjc",
