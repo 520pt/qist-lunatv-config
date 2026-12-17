@@ -644,8 +644,8 @@
     },
     "site_40": {
       "name": "🎬闪电4K",
-      "api": "http://oo.sduc.site",
-      "detail": "http://oo.sduc.site",
+      "api": "http://sd.sduc.live",
+      "detail": "http://sd.sduc.live",
       "_tvbox": {
         "key": "闪电",
         "name": "闪电 • 4K",
@@ -653,8 +653,8 @@
         "api": "csp_PanWebShare",
         "ext": {
           "site": [
-            "http://oo.sduc.site",
-            "http://sd.sduc.site"
+            "http://sd.sduc.live",
+            "http://go.sduc.store"
           ]
         },
         "compatible": false
