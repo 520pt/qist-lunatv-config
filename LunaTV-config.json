@@ -55,11 +55,6 @@
       "name": "🎬360",
       "api": "https://360zy.com/api.php/provide/vod",
       "detail": "https://360zy.com"
-    },
-    "api_zuidapi_com": {
-      "name": "🎬最大",
-      "api": "https://api.zuidapi.com/api.php/provide/vod",
-      "detail": "https://api.zuidapi.com"
     }
   },
   "lives": {
