@@ -1,25 +1,25 @@
 {
   "cache_time": 7200,
   "api_site": {
-    "caiji_dyttzyapi_com": {
+    "api_dyttcj_com": {
       "name": "🎬电影天堂",
-      "api": "http://caiji.dyttzyapi.com/api.php/provide/vod",
-      "detail": "http://caiji.dyttzyapi.com"
+      "api": "https://api.dyttcj.com/api.php/provide/vod",
+      "detail": "https://api.dyttcj.com"
     },
-    "cj_lziapi_com": {
+    "lzzyapi_com": {
       "name": "🎬量子",
-      "api": "https://cj.lziapi.com/api.php/provide/vod",
-      "detail": "https://cj.lziapi.com"
+      "api": "https://lzzyapi.com/api.php/provide/vod",
+      "detail": "https://lzzyapi.com"
     },
     "ffzy_tv": {
       "name": "🎬非凡",
       "api": "http://ffzy.tv/api.php/provide/vod",
       "detail": "http://ffzy.tv"
     },
-    "api_ukuapi_com": {
+    "api_ukuapi88_com": {
       "name": "🎬尤酷",
-      "api": "https://api.ukuapi.com/api.php/provide/vod",
-      "detail": "https://api.ukuapi.com"
+      "api": "https://api.ukuapi88.com/api.php/provide/vod",
+      "detail": "https://api.ukuapi88.com"
     },
     "jszyapi_com": {
       "name": "🎬极速",
@@ -31,10 +31,10 @@
       "api": "https://api.apibdzy.com/api.php/provide/vod",
       "detail": "https://api.apibdzy.com"
     },
-    "bfzyapi_com": {
+    "apibfzy_com": {
       "name": "🎬暴風",
-      "api": "https://bfzyapi.com/api.php/provide/vod",
-      "detail": "https://bfzyapi.com"
+      "api": "https://apibfzy.com/api.php/provide/vod",
+      "detail": "https://apibfzy.com"
     },
     "api_juliang_live": {
       "name": "🎬巨量",

@@ -1846,13 +1846,13 @@
     },
     "site_123": {
       "name": "🎬电影天堂",
-      "api": "http://caiji.dyttzyapi.com/api.php/provide/vod",
-      "detail": "http://caiji.dyttzyapi.com",
+      "api": "https://api.dyttcj.com/api.php/provide/vod",
+      "detail": "https://api.dyttcj.com",
       "_tvbox": {
         "key": "电影天堂",
         "name": "影视 • 电影天堂",
         "type": 1,
-        "api": "http://caiji.dyttzyapi.com/api.php/provide/vod",
+        "api": "https://api.dyttcj.com/api.php/provide/vod",
         "ext": null,
         "compatible": true
       }
@@ -1885,13 +1885,13 @@
     },
     "site_126": {
       "name": "🎬量子",
-      "api": "https://cj.lziapi.com/api.php/provide/vod",
-      "detail": "https://cj.lziapi.com",
+      "api": "https://lzzyapi.com/api.php/provide/vod",
+      "detail": "https://lzzyapi.com",
       "_tvbox": {
         "key": "量子",
         "name": "影视 • 量子[直连]",
         "type": 1,
-        "api": "https://cj.lziapi.com/api.php/provide/vod/",
+        "api": "https://lzzyapi.com/api.php/provide/vod/?ac=list",
         "ext": null,
         "compatible": true
       }
@@ -1911,26 +1911,26 @@
     },
     "site_128": {
       "name": "🎬索尼",
-      "api": "https://suoniapi.com/api.php/provide/vod",
-      "detail": "https://suoniapi.com",
+      "api": "https://suonizy.com/api.php/provide/vod",
+      "detail": "https://suonizy.com",
       "_tvbox": {
         "key": "索尼",
         "name": "影视 • 索尼[直连]",
         "type": 0,
-        "api": "https://suoniapi.com/api.php/provide/vod/at/xml/",
+        "api": "https://suonizy.com/api.php/provide/vod/at/xml/",
         "ext": null,
         "compatible": true
       }
     },
     "U": {
       "name": "🎬尤酷",
-      "api": "https://api.ukuapi.com/api.php/provide/vod",
-      "detail": "https://api.ukuapi.com",
+      "api": "https://api.ukuapi88.com/api.php/provide/vod",
+      "detail": "https://api.ukuapi88.com",
       "_tvbox": {
         "key": "U酷资源風",
         "name": "影视 • 尤酷[直连]",
         "type": 1,
-        "api": "https://api.ukuapi.com/api.php/provide/vod/?ac=list",
+        "api": "https://api.ukuapi88.com/api.php/provide/vod/",
         "ext": null,
         "compatible": true
       }
@@ -1963,13 +1963,13 @@
     },
     "site_132": {
       "name": "🎬率率",
-      "api": "https://suoniapi.com/api.php/provide/vod",
-      "detail": "https://suoniapi.com",
+      "api": "https://suonizy.com/api.php/provide/vod",
+      "detail": "https://suonizy.com",
       "_tvbox": {
         "key": "率率",
         "name": "影视 • 率率[直连]",
         "type": 1,
-        "api": "https://suoniapi.com/api.php/provide/vod/?ac=list",
+        "api": "https://suonizy.com/api.php/provide/vod/?ac=list",
         "ext": null,
         "compatible": true
       }
@@ -1989,13 +1989,13 @@
     },
     "site_134": {
       "name": "🎬暴風",
-      "api": "https://bfzyapi.com/api.php/provide/vod",
-      "detail": "https://bfzyapi.com",
+      "api": "https://apibfzy.com/api.php/provide/vod",
+      "detail": "https://apibfzy.com",
       "_tvbox": {
         "key": "暴風",
         "name": "影视 • 暴風[直连]",
         "type": 1,
-        "api": "https://bfzyapi.com/api.php/provide/vod/?ac=list",
+        "api": "https://apibfzy.com/api.php/provide/vod/",
         "ext": null,
         "compatible": true
       }

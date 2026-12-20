@@ -7,17 +7,17 @@
   ],
   "supported": [
     {
-      "key": "caiji_dyttzyapi_com",
+      "key": "api_dyttcj_com",
       "name": "🎬电影天堂",
-      "api": "http://caiji.dyttzyapi.com/api.php/provide/vod",
+      "api": "https://api.dyttcj.com/api.php/provide/vod",
       "keyword": "斗罗",
       "results": 13,
       "playable": 13
     },
     {
-      "key": "cj_lziapi_com",
+      "key": "lzzyapi_com",
       "name": "🎬量子",
-      "api": "https://cj.lziapi.com/api.php/provide/vod",
+      "api": "https://lzzyapi.com/api.php/provide/vod",
       "keyword": "斗罗",
       "results": 20,
       "playable": 20
@@ -31,9 +31,9 @@
       "playable": 17
     },
     {
-      "key": "api_ukuapi_com",
+      "key": "api_ukuapi88_com",
       "name": "🎬尤酷",
-      "api": "https://api.ukuapi.com/api.php/provide/vod",
+      "api": "https://api.ukuapi88.com/api.php/provide/vod",
       "keyword": "斗罗",
       "results": 10,
       "playable": 10
@@ -55,9 +55,9 @@
       "playable": 13
     },
     {
-      "key": "bfzyapi_com",
+      "key": "apibfzy_com",
       "name": "🎬暴風",
-      "api": "https://bfzyapi.com/api.php/provide/vod",
+      "api": "https://apibfzy.com/api.php/provide/vod",
       "keyword": "斗罗",
       "results": 20,
       "playable": 20
@@ -111,9 +111,9 @@
       "error": "仙逆: JSONDecodeError: Expecting value: line 1 column 1 (char 0)"
     },
     {
-      "key": "suoniapi_com",
+      "key": "suonizy_com",
       "name": "🎬索尼",
-      "api": "https://suoniapi.com/api.php/provide/vod",
+      "api": "https://suonizy.com/api.php/provide/vod",
       "error": "仙逆: JSONDecodeError: Expecting value: line 1 column 1 (char 0)"
     },
     {
