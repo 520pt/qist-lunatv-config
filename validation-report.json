@@ -23,14 +23,6 @@
       "playable": 20
     },
     {
-      "key": "ffzy_tv",
-      "name": "🎬非凡",
-      "api": "http://ffzy.tv/api.php/provide/vod",
-      "keyword": "斗罗",
-      "results": 17,
-      "playable": 17
-    },
-    {
       "key": "api_ukuapi88_com",
       "name": "🎬尤酷",
       "api": "https://api.ukuapi88.com/api.php/provide/vod",
@@ -76,7 +68,7 @@
       "api": "https://api.wujinapi.com/api.php/provide/vod",
       "keyword": "斗罗",
       "results": 20,
-      "playable": 19
+      "playable": 20
     },
     {
       "key": "caiji_moduapi_cc",
@@ -111,6 +103,12 @@
       "error": "仙逆: JSONDecodeError: Expecting value: line 1 column 1 (char 0)"
     },
     {
+      "key": "ffzy_tv",
+      "name": "🎬非凡",
+      "api": "http://ffzy.tv/api.php/provide/vod",
+      "error": "仙逆: HTTPError: HTTP Error 403: Forbidden"
+    },
+    {
       "key": "suonizy_com",
       "name": "🎬索尼",
       "api": "https://suonizy.com/api.php/provide/vod",
@@ -124,6 +122,6 @@
     }
   ],
   "candidate_count": 15,
-  "supported_count": 12,
+  "supported_count": 11,
   "live_count": 5
 }
