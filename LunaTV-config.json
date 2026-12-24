@@ -11,6 +11,11 @@
       "api": "https://lzzyapi.com/api.php/provide/vod",
       "detail": "https://lzzyapi.com"
     },
+    "ffzy_tv": {
+      "name": "🎬非凡",
+      "api": "http://ffzy.tv/api.php/provide/vod",
+      "detail": "http://ffzy.tv"
+    },
     "api_ukuapi88_com": {
       "name": "🎬尤酷",
       "api": "https://api.ukuapi88.com/api.php/provide/vod",
@@ -20,11 +25,6 @@
       "name": "🎬极速",
       "api": "https://jszyapi.com/api.php/provide/vod",
       "detail": "https://jszyapi.com"
-    },
-    "api_apibdzy_com": {
-      "name": "🎬百度",
-      "api": "https://api.apibdzy.com/api.php/provide/vod",
-      "detail": "https://api.apibdzy.com"
     },
     "apibfzy_com": {
       "name": "🎬暴風",
