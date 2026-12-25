@@ -45,35 +45,31 @@
         "duplicates": 57
       },
       {
-        "url": "https://raw.githubusercontent.com/smallmain/moontv-aggr-config/main/full.txt",
-        "api_site": 62,
-        "added": 26,
-        "duplicates": 36
-      },
-      {
         "url": "https://raw.githubusercontent.com/hafrey1/LunaTV-config/main/jin18.txt",
         "api_site": 28,
         "added": 0,
         "duplicates": 28
       },
       {
-        "url": "https://raw.githubusercontent.com/qianqikun/LunaTV-config/main/jin18.txt",
-        "api_site": 44,
-        "added": 0,
-        "duplicates": 44
-      },
-      {
         "url": "https://raw.githubusercontent.com/smallmain/moontv-aggr-config/main/full-plus18.txt",
         "api_site": 88,
-        "added": 3,
-        "duplicates": 85
+        "added": 29,
+        "duplicates": 59
       }
     ],
-    "skipped_duplicates": 250,
+    "skipped_duplicates": 144,
     "failed": [
       {
         "url": "https://raw.githubusercontent.com/netput-web/LunaTV-config/main/LunaTV-config.txt",
         "error": "HTTPError: HTTP Error 404: Not Found"
+      },
+      {
+        "url": "https://raw.githubusercontent.com/smallmain/moontv-aggr-config/main/full.txt",
+        "error": "HTTPError: HTTP Error 503: Backend.max_conn reached"
+      },
+      {
+        "url": "https://raw.githubusercontent.com/qianqikun/LunaTV-config/main/jin18.txt",
+        "error": "HTTPError: HTTP Error 503: Backend.max_conn reached"
       },
       {
         "url": "https://raw.githubusercontent.com/netput-web/LunaTV-config/main/jin18.txt",
