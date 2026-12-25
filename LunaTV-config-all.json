@@ -239,6 +239,19 @@
       }
     },
     "site_19": {
+      "name": "🎬咕噜APP",
+      "api": "./py/咕噜.py",
+      "detail": "",
+      "_tvbox": {
+        "key": "咕噜",
+        "name": "咕噜 • APP",
+        "type": 3,
+        "api": "./py/咕噜.py",
+        "ext": null,
+        "compatible": false
+      }
+    },
+    "site_20": {
       "name": "🎬热播APP",
       "api": "http://v.rbotv.cn",
       "detail": "http://v.rbotv.cn",
@@ -253,7 +266,7 @@
         "compatible": false
       }
     },
-    "site_20": {
+    "site_21": {
       "name": "🎬一起APP",
       "api": "csp_AppYQK",
       "detail": "",
@@ -266,7 +279,7 @@
         "compatible": false
       }
     },
-    "site_21": {
+    "site_22": {
       "name": "🎬天鹅APP",
       "api": "csp_AppTe",
       "detail": "",
@@ -279,7 +292,7 @@
         "compatible": false
       }
     },
-    "site_22": {
+    "site_23": {
       "name": "🎬看么APP",
       "api": "csp_KanJuMe",
       "detail": "",
@@ -288,19 +301,6 @@
         "name": "看么 • APP",
         "type": 3,
         "api": "csp_KanJuMe",
-        "ext": null,
-        "compatible": false
-      }
-    },
-    "site_23": {
-      "name": "🎬咕噜APP",
-      "api": "csp_Gulu",
-      "detail": "",
-      "_tvbox": {
-        "key": "咕噜",
-        "name": "咕噜 • APP",
-        "type": 3,
-        "api": "csp_Gulu",
         "ext": null,
         "compatible": false
       }
