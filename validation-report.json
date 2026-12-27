@@ -47,14 +47,6 @@
       "playable": 20
     },
     {
-      "key": "api_apibdzy_com",
-      "name": "🎬百度",
-      "api": "https://api.apibdzy.com/api.php/provide/vod",
-      "keyword": "斗罗",
-      "results": 13,
-      "playable": 13
-    },
-    {
       "key": "apibfzy_com",
       "name": "🎬暴風",
       "api": "https://apibfzy.com/api.php/provide/vod",
@@ -87,6 +79,14 @@
       "playable": 19
     },
     {
+      "key": "360zy_com",
+      "name": "🎬360",
+      "api": "https://360zy.com/api.php/provide/vod",
+      "keyword": "斗罗",
+      "results": 20,
+      "playable": 20
+    },
+    {
       "key": "api_zuidapi_com",
       "name": "🎬最大",
       "api": "https://api.zuidapi.com/api.php/provide/vod",
@@ -115,9 +115,9 @@
       "error": "仙逆: list=20, playable_m3u8=0"
     },
     {
-      "key": "360zy_com",
-      "name": "🎬360",
-      "api": "https://360zy.com/api.php/provide/vod",
+      "key": "api_apibdzy_com",
+      "name": "🎬百度",
+      "api": "https://api.apibdzy.com/api.php/provide/vod",
       "error": "仙逆: TimeoutError: The read operation timed out"
     }
   ],

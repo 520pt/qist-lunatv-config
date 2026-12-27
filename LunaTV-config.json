@@ -26,11 +26,6 @@
       "api": "https://jszyapi.com/api.php/provide/vod",
       "detail": "https://jszyapi.com"
     },
-    "api_apibdzy_com": {
-      "name": "🎬百度",
-      "api": "https://api.apibdzy.com/api.php/provide/vod",
-      "detail": "https://api.apibdzy.com"
-    },
     "apibfzy_com": {
       "name": "🎬暴風",
       "api": "https://apibfzy.com/api.php/provide/vod",
@@ -50,6 +45,11 @@
       "name": "🎬魔都",
       "api": "https://caiji.moduapi.cc/api.php/provide/vod",
       "detail": "https://caiji.moduapi.cc"
+    },
+    "360zy_com": {
+      "name": "🎬360",
+      "api": "https://360zy.com/api.php/provide/vod",
+      "detail": "https://360zy.com"
     },
     "api_zuidapi_com": {
       "name": "🎬最大",
