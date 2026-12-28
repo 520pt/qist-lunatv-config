@@ -90,9 +90,9 @@
       "key": "360zy_com",
       "name": "🎬360",
       "api": "https://360zy.com/api.php/provide/vod",
-      "keyword": "庆余年",
-      "results": 3,
-      "playable": 3
+      "keyword": "斗罗",
+      "results": 20,
+      "playable": 20
     },
     {
       "key": "api_zuidapi_com",
