@@ -876,6 +876,24 @@
       }
     },
     "site_54": {
+      "name": "🎬港湾4K",
+      "api": "https://www.dyg123.net",
+      "detail": "https://www.dyg123.net",
+      "_tvbox": {
+        "key": "港湾",
+        "name": "港湾 • 4K",
+        "type": 3,
+        "api": "csp_DianYingG",
+        "ext": {
+          "site": [
+            "https://www.dyg123.net",
+            "https://www.dyg123.cc"
+          ]
+        },
+        "compatible": false
+      }
+    },
+    "site_55": {
       "name": "🎬搬运4K",
       "api": "csp_BanYunDao",
       "detail": "",
@@ -884,19 +902,6 @@
         "name": "搬运 • 4K",
         "type": 3,
         "api": "csp_BanYunDao",
-        "ext": null,
-        "compatible": false
-      }
-    },
-    "site_55": {
-      "name": "🎬港湾4K",
-      "api": "csp_DianYingG",
-      "detail": "",
-      "_tvbox": {
-        "key": "港湾",
-        "name": "港湾 • 4K",
-        "type": 3,
-        "api": "csp_DianYingG",
         "ext": null,
         "compatible": false
       }
@@ -1178,6 +1183,19 @@
       }
     },
     "site_75": {
+      "name": "🎬微微动漫",
+      "api": "csp_AnimeVivy",
+      "detail": "",
+      "_tvbox": {
+        "key": "微微动漫",
+        "name": "微微 • 动漫",
+        "type": 3,
+        "api": "csp_AnimeVivy",
+        "ext": null,
+        "compatible": false
+      }
+    },
+    "site_76": {
       "name": "🎬稀饭动漫",
       "api": "csp_AnimeXifan",
       "detail": "",
@@ -1190,7 +1208,7 @@
         "compatible": false
       }
     },
-    "site_76": {
+    "site_77": {
       "name": "🎬巴士动漫",
       "api": "csp_AnimeBashi",
       "detail": "",
@@ -1203,7 +1221,7 @@
         "compatible": false
       }
     },
-    "site_77": {
+    "site_78": {
       "name": "🎬吉里动漫",
       "api": "csp_AnimeGiri",
       "detail": "",
@@ -1216,7 +1234,7 @@
         "compatible": false
       }
     },
-    "site_78": {
+    "site_79": {
       "name": "🎬花子动漫",
       "api": "csp_AnimeHuazi",
       "detail": "",
@@ -1229,7 +1247,7 @@
         "compatible": false
       }
     },
-    "site_79": {
+    "site_80": {
       "name": "🎬漫国动漫",
       "api": "csp_AnimeGHG",
       "detail": "",
@@ -1242,7 +1260,7 @@
         "compatible": false
       }
     },
-    "site_80": {
+    "site_81": {
       "name": "🎬荐片磁力",
       "api": "https://www.zxfmj.com",
       "detail": "https://www.zxfmj.com",
@@ -1259,7 +1277,7 @@
         "compatible": false
       }
     },
-    "site_81": {
+    "site_82": {
       "name": "🎬美剧迷磁力",
       "api": "csp_MeijuMi",
       "detail": "",
@@ -1272,7 +1290,7 @@
         "compatible": false
       }
     },
-    "site_82": {
+    "site_83": {
       "name": "🎬迅雷吧磁力",
       "api": "https://xunlei8.me",
       "detail": "https://xunlei8.me",
@@ -1282,19 +1300,6 @@
         "type": 3,
         "api": "csp_Xunlei8",
         "ext": "https://xunlei8.me",
-        "compatible": false
-      }
-    },
-    "site_83": {
-      "name": "🎬电影港磁力",
-      "api": "csp_DianYingG",
-      "detail": "",
-      "_tvbox": {
-        "key": "电影港",
-        "name": "电影港 • 磁力",
-        "type": 3,
-        "api": "csp_DianYingG",
-        "ext": null,
         "compatible": false
       }
     },
