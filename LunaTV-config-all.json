@@ -332,45 +332,6 @@
       }
     },
     "site_26": {
-      "name": "🎬一起APP",
-      "api": "csp_AppYQK",
-      "detail": "",
-      "_tvbox": {
-        "key": "一起影视",
-        "name": "一起 • APP",
-        "type": 3,
-        "api": "csp_AppYQK",
-        "ext": null,
-        "compatible": false
-      }
-    },
-    "site_27": {
-      "name": "🎬天鹅APP",
-      "api": "csp_AppTe",
-      "detail": "",
-      "_tvbox": {
-        "key": "天鹅",
-        "name": "天鹅 • APP",
-        "type": 3,
-        "api": "csp_AppTe",
-        "ext": null,
-        "compatible": false
-      }
-    },
-    "site_28": {
-      "name": "🎬看么APP",
-      "api": "csp_KanJuMe",
-      "detail": "",
-      "_tvbox": {
-        "key": "看么",
-        "name": "看么 • APP",
-        "type": 3,
-        "api": "csp_KanJuMe",
-        "ext": null,
-        "compatible": false
-      }
-    },
-    "site_29": {
       "name": "🎬韩圈APP",
       "api": "csp_Hxq",
       "detail": "",
@@ -383,7 +344,7 @@
         "compatible": false
       }
     },
-    "site_30": {
+    "site_27": {
       "name": "🎬多多APP",
       "api": "https://dduotv.com",
       "detail": "https://dduotv.com",
@@ -399,30 +360,6 @@
           "sk": "WEB-50a8e9c84a1dc05669a692ded99a2dac46527229e607a7be15db88dbc59059d1",
           "x_client": "8f3d2a1c7b6e5d4c9a0b1f2e3d4c5b6a",
           "web-sign": "ddtvf65f3a83d8d9ad6f"
-        },
-        "compatible": false
-      }
-    },
-    "site_31": {
-      "name": "🎬师兄APP",
-      "api": "http://appp.dsx.ac/ndsx.php",
-      "detail": "http://appp.dsx.ac",
-      "_tvbox": {
-        "key": "师兄",
-        "name": "师兄 • APP",
-        "type": 3,
-        "api": "csp_AppV7",
-        "ext": {
-          "host": "http://appp.dsx.ac/ndsx.php",
-          "version": "4.0.6",
-          "version_number": "4006",
-          "pk_id": "com.qdsj.zxt.hzjc",
-          "build_time": "1790053427039",
-          "sign_md5": "56a4bb80bd67422e9c5b48f003d445c8",
-          "apk_length": "59954699",
-          "platform": "",
-          "platform_version": "TP1A.220624.014",
-          "user_agent": "Dart/3.11 (dart:io)"
         },
         "compatible": false
       }
@@ -467,7 +404,7 @@
         "compatible": false
       }
     },
-    "site_34": {
+    "site_30": {
       "name": "🎬天堂APP",
       "api": "https://dyttandroid04-1372779881.cos.ap-shanghai.myqcloud.com/app_dyttandroid.txt",
       "detail": "https://dyttandroid04-1372779881.cos.ap-shanghai.myqcloud.com",
@@ -490,7 +427,7 @@
         "compatible": false
       }
     },
-    "site_35": {
+    "site_31": {
       "name": "🎬橘汁APP",
       "api": "https://1848463092.cdn.123clouddisk.com/1848463092/cct/az.txt",
       "detail": "https://1848463092.cdn.123clouddisk.com",
@@ -513,7 +450,7 @@
         "compatible": false
       }
     },
-    "site_36": {
+    "site_32": {
       "name": "🎬华谊APP",
       "api": "https://1851089669.cdn.123clouddisk.com/1851089669/44107727",
       "detail": "https://1851089669.cdn.123clouddisk.com",
@@ -536,7 +473,7 @@
         "compatible": false
       }
     },
-    "site_37": {
+    "site_33": {
       "name": "🎬苹果APP",
       "api": "https://xpgandroid03-1372779881.cos.ap-beijing.myqcloud.com/app_xpg_android.txt",
       "detail": "https://xpgandroid03-1372779881.cos.ap-beijing.myqcloud.com",
@@ -559,7 +496,7 @@
         "compatible": false
       }
     },
-    "site_38": {
+    "site_34": {
       "name": "🎬蓝鹰APP",
       "api": "https://xinlanyinghb.oss-cn-wuhan-lr.aliyuncs.com/lysjzx.txt",
       "detail": "https://xinlanyinghb.oss-cn-wuhan-lr.aliyuncs.com",
@@ -578,7 +515,7 @@
         "compatible": false
       }
     },
-    "site_39": {
+    "site_35": {
       "name": "🎬蓝鸟APP",
       "api": "https://lanyingjisu.oss-cn-wuhan-lr.aliyuncs.com/lyjszx.txt",
       "detail": "https://lanyingjisu.oss-cn-wuhan-lr.aliyuncs.com",
@@ -597,7 +534,7 @@
         "compatible": false
       }
     },
-    "site_40": {
+    "site_36": {
       "name": "🎬星梦APP",
       "api": "https://ys.vidz.asia/yz.txt",
       "detail": "https://ys.vidz.asia",
@@ -645,7 +582,7 @@
         "compatible": false
       }
     },
-    "site_43": {
+    "site_39": {
       "name": "🎬哔哩合集",
       "api": "http://127.0.0.1:9978/file/TVBox/bili_cookie.txt",
       "detail": "http://127.0.0.1:9978",
@@ -661,7 +598,7 @@
         "compatible": false
       }
     },
-    "site_44": {
+    "site_40": {
       "name": "🎬哔哩视频",
       "api": "http://127.0.0.1:9978/file/TVBox/bili_cookie.txt",
       "detail": "http://127.0.0.1:9978",
@@ -676,7 +613,7 @@
         "compatible": false
       }
     },
-    "site_45": {
+    "site_41": {
       "name": "🎬玩偶4K",
       "api": "https://www.wogg.live",
       "detail": "https://www.wogg.live",
@@ -696,7 +633,7 @@
         "compatible": false
       }
     },
-    "site_46": {
+    "site_42": {
       "name": "🎬快映4K",
       "api": "http://xsayang.fun",
       "detail": "http://xsayang.fun",
@@ -714,7 +651,7 @@
         "compatible": false
       }
     },
-    "site_47": {
+    "site_43": {
       "name": "🎬木偶4K",
       "api": "https://123.666291.xyz",
       "detail": "https://123.666291.xyz",
@@ -734,7 +671,7 @@
         "compatible": false
       }
     },
-    "site_48": {
+    "site_44": {
       "name": "🎬闪电4K",
       "api": "http://sd.sduc.live",
       "detail": "http://sd.sduc.live",
@@ -752,7 +689,7 @@
         "compatible": false
       }
     },
-    "site_49": {
+    "site_45": {
       "name": "🎬多多4K",
       "api": "https://tv.yydsys.top",
       "detail": "https://tv.yydsys.top",
@@ -771,7 +708,7 @@
         "compatible": false
       }
     },
-    "site_50": {
+    "site_46": {
       "name": "🎬虎斑4K",
       "api": "http://xhban.xyz",
       "detail": "http://xhban.xyz",
@@ -789,7 +726,7 @@
         "compatible": false
       }
     },
-    "site_51": {
+    "site_47": {
       "name": "🎬花卷4K",
       "api": "https://www.hjzhencai.top",
       "detail": "https://www.hjzhencai.top",
@@ -807,7 +744,7 @@
         "compatible": false
       }
     },
-    "site_52": {
+    "site_48": {
       "name": "🎬种子4K",
       "api": "https://seedog.cc",
       "detail": "https://seedog.cc",
@@ -826,7 +763,7 @@
         "compatible": false
       }
     },
-    "site_53": {
+    "site_49": {
       "name": "🎬七味4K",
       "api": "https://www.75avi.com",
       "detail": "https://www.75avi.com",
@@ -847,7 +784,7 @@
         "compatible": false
       }
     },
-    "site_54": {
+    "site_50": {
       "name": "🎬立播4K",
       "api": "https://libvio.host",
       "detail": "https://libvio.host",
@@ -866,7 +803,7 @@
         "compatible": false
       }
     },
-    "site_55": {
+    "site_51": {
       "name": "🎬指南4K",
       "api": "https://4kzn.com",
       "detail": "https://4kzn.com",
@@ -883,7 +820,7 @@
         "compatible": false
       }
     },
-    "site_56": {
+    "site_52": {
       "name": "🎬茉莉4K",
       "api": "https://www.hdmoli.com",
       "detail": "https://www.hdmoli.com",
@@ -901,7 +838,7 @@
         "compatible": false
       }
     },
-    "site_57": {
+    "site_53": {
       "name": "🎬泡沫4K",
       "api": "https://pomo.mom",
       "detail": "https://pomo.mom",
@@ -922,7 +859,7 @@
         "compatible": false
       }
     },
-    "site_58": {
+    "site_54": {
       "name": "🎬六维4K",
       "api": "https://www.xb6v.com",
       "detail": "https://www.xb6v.com",
@@ -940,7 +877,7 @@
         "compatible": false
       }
     },
-    "site_59": {
+    "site_55": {
       "name": "🎬港湾4K",
       "api": "https://www.dyg123.net",
       "detail": "https://www.dyg123.net",
@@ -958,7 +895,7 @@
         "compatible": false
       }
     },
-    "site_60": {
+    "site_56": {
       "name": "🎬搬运4K",
       "api": "csp_BanYunDao",
       "detail": "",
@@ -971,7 +908,7 @@
         "compatible": false
       }
     },
-    "site_61": {
+    "site_57": {
       "name": "🎬爱盼4K",
       "api": "csp_AiPan",
       "detail": "",
@@ -984,7 +921,7 @@
         "compatible": false
       }
     },
-    "site_62": {
+    "site_58": {
       "name": "🎬移动4K",
       "api": "csp_Yidong4K",
       "detail": "",
@@ -997,7 +934,7 @@
         "compatible": false
       }
     },
-    "site_63": {
+    "site_59": {
       "name": "🎬即刻4K",
       "api": "csp_Jike",
       "detail": "",
@@ -1010,7 +947,7 @@
         "compatible": false
       }
     },
-    "site_64": {
+    "site_60": {
       "name": "🎬双星4K",
       "api": "csp_ShuangXing",
       "detail": "",
@@ -1023,7 +960,7 @@
         "compatible": false
       }
     },
-    "site_65": {
+    "site_61": {
       "name": "🎬卡卡4K",
       "api": "csp_KKPan",
       "detail": "",
@@ -1036,7 +973,7 @@
         "compatible": false
       }
     },
-    "site_66": {
+    "site_62": {
       "name": "🎬七猫短剧",
       "api": "csp_ShortQimao",
       "detail": "",
@@ -1049,7 +986,7 @@
         "compatible": false
       }
     },
-    "site_67": {
+    "site_63": {
       "name": "🎬河马短剧",
       "api": "csp_ShortHema",
       "detail": "",
@@ -1062,7 +999,7 @@
         "compatible": false
       }
     },
-    "site_68": {
+    "site_64": {
       "name": "🎬围观短剧",
       "api": "csp_ShortWeiguan",
       "detail": "",
@@ -1075,7 +1012,7 @@
         "compatible": false
       }
     },
-    "site_69": {
+    "site_65": {
       "name": "🎬好看短剧",
       "api": "csp_ShortHaokan",
       "detail": "",
@@ -1088,7 +1025,7 @@
         "compatible": false
       }
     },
-    "site_70": {
+    "site_66": {
       "name": "🎬星芽短剧",
       "api": "csp_ShortXingya",
       "detail": "",
@@ -1101,7 +1038,7 @@
         "compatible": false
       }
     },
-    "site_71": {
+    "site_67": {
       "name": "🎬看剧影视",
       "api": "csp_KanJuAI",
       "detail": "",
@@ -1114,7 +1051,7 @@
         "compatible": false
       }
     },
-    "site_72": {
+    "site_68": {
       "name": "🎬星辰影视",
       "api": "csp_XingChen",
       "detail": "",
@@ -1127,7 +1064,7 @@
         "compatible": false
       }
     },
-    "site_73": {
+    "site_69": {
       "name": "🎬旺旺影视",
       "api": "https://vip.wwgz.cn:5200",
       "detail": "https://vip.wwgz.cn:5200",
@@ -1140,7 +1077,7 @@
         "compatible": false
       }
     },
-    "site_74": {
+    "site_70": {
       "name": "🎬独播影视",
       "api": "csp_Duboku",
       "detail": "",
@@ -1153,7 +1090,7 @@
         "compatible": false
       }
     },
-    "site_75": {
+    "site_71": {
       "name": "🎬瓜子影视",
       "api": "https://sdapi.wjwyms.com",
       "detail": "https://sdapi.wjwyms.com",
@@ -1178,7 +1115,7 @@
         "compatible": false
       }
     },
-    "site_76": {
+    "site_72": {
       "name": "🎬金牌影视",
       "api": "https://www.sunnafh.com,https://m.sizhengxt.com,https://m.jiabaide.cn",
       "detail": "https://www.sunnafh.com,https:",
@@ -1191,7 +1128,7 @@
         "compatible": false
       }
     },
-    "site_77": {
+    "site_73": {
       "name": "🎬爱看影视",
       "api": "csp_Ikanbot",
       "detail": "",
@@ -1217,7 +1154,7 @@
         "compatible": false
       }
     },
-    "site_79": {
+    "site_75": {
       "name": "🎬番社动漫",
       "api": "https://www.dora-video.cn/search/sy/?niandai={year}&cat={class}&tag={cateId}&gaojijiansuo=1&zhuangtai={by}",
       "detail": "https://www.dora-video.cn",
@@ -1247,20 +1184,7 @@
         "compatible": false
       }
     },
-    "site_80": {
-      "name": "🎬微微动漫",
-      "api": "csp_AnimeVivy",
-      "detail": "",
-      "_tvbox": {
-        "key": "微微动漫",
-        "name": "微微 • 动漫",
-        "type": 3,
-        "api": "csp_AnimeVivy",
-        "ext": null,
-        "compatible": false
-      }
-    },
-    "site_81": {
+    "site_76": {
       "name": "🎬稀饭动漫",
       "api": "csp_AnimeXifan",
       "detail": "",
@@ -1273,7 +1197,7 @@
         "compatible": false
       }
     },
-    "site_82": {
+    "site_77": {
       "name": "🎬巴士动漫",
       "api": "csp_AnimeBashi",
       "detail": "",
@@ -1286,7 +1210,7 @@
         "compatible": false
       }
     },
-    "site_83": {
+    "site_78": {
       "name": "🎬吉里动漫",
       "api": "csp_AnimeGiri",
       "detail": "",
@@ -1299,7 +1223,7 @@
         "compatible": false
       }
     },
-    "site_84": {
+    "site_79": {
       "name": "🎬花子动漫",
       "api": "csp_AnimeHuazi",
       "detail": "",
@@ -1312,7 +1236,7 @@
         "compatible": false
       }
     },
-    "site_85": {
+    "site_80": {
       "name": "🎬漫国动漫",
       "api": "csp_AnimeGHG",
       "detail": "",
@@ -1325,7 +1249,7 @@
         "compatible": false
       }
     },
-    "site_86": {
+    "site_81": {
       "name": "🎬荐片磁力",
       "api": "https://www.zxfmj.com",
       "detail": "https://www.zxfmj.com",
@@ -1342,7 +1266,7 @@
         "compatible": false
       }
     },
-    "site_87": {
+    "site_82": {
       "name": "🎬美剧迷磁力",
       "api": "csp_MeijuMi",
       "detail": "",
@@ -1355,7 +1279,7 @@
         "compatible": false
       }
     },
-    "site_88": {
+    "site_83": {
       "name": "🎬迅雷吧磁力",
       "api": "https://xunlei8.me",
       "detail": "https://xunlei8.me",
@@ -1368,7 +1292,7 @@
         "compatible": false
       }
     },
-    "site_89": {
+    "site_84": {
       "name": "🎬阿里云盘",
       "api": "csp_PanAli",
       "detail": "",
@@ -1381,7 +1305,7 @@
         "compatible": false
       }
     },
-    "site_90": {
+    "site_85": {
       "name": "🎬夸克网盘",
       "api": "csp_PanQuark",
       "detail": "",
@@ -1407,7 +1331,7 @@
         "compatible": false
       }
     },
-    "site_92": {
+    "site_87": {
       "name": "🎬百度网盘",
       "api": "csp_PanBaidu",
       "detail": "",
@@ -1420,7 +1344,7 @@
         "compatible": false
       }
     },
-    "site_93": {
+    "site_88": {
       "name": "🎬迅雷云盘",
       "api": "csp_PanXunlei",
       "detail": "",
@@ -1433,7 +1357,7 @@
         "compatible": false
       }
     },
-    "site_94": {
+    "site_89": {
       "name": "🎬光鸭云盘",
       "api": "csp_PanGuangya",
       "detail": "",
@@ -1446,7 +1370,7 @@
         "compatible": false
       }
     },
-    "site_95": {
+    "site_90": {
       "name": "🎬天翼云盘",
       "api": "csp_PanTianyi",
       "detail": "",
@@ -1472,7 +1396,7 @@
         "compatible": false
       }
     },
-    "site_97": {
+    "site_92": {
       "name": "🎬觅盘搜索",
       "api": "csp_MiPan",
       "detail": "",
@@ -1485,7 +1409,7 @@
         "compatible": false
       }
     },
-    "site_98": {
+    "site_93": {
       "name": "🎬盘搜搜索",
       "api": "csp_PanSou",
       "detail": "",
@@ -1498,7 +1422,7 @@
         "compatible": false
       }
     },
-    "site_99": {
+    "site_94": {
       "name": "🎬酷乐搜索",
       "api": "csp_KuLe",
       "detail": "",
@@ -1511,7 +1435,7 @@
         "compatible": false
       }
     },
-    "site_100": {
+    "site_95": {
       "name": "🎬百酷搜索",
       "api": "csp_Baiku",
       "detail": "",
@@ -1524,7 +1448,7 @@
         "compatible": false
       }
     },
-    "site_101": {
+    "site_96": {
       "name": "🎬趣盘搜索",
       "api": "csp_QuPanSo",
       "detail": "",
@@ -1537,7 +1461,7 @@
         "compatible": false
       }
     },
-    "site_102": {
+    "site_97": {
       "name": "🎬鬼鬼搜索",
       "api": "csp_GuiGui",
       "detail": "",
@@ -1563,7 +1487,7 @@
         "compatible": false
       }
     },
-    "site_104": {
+    "site_99": {
       "name": "🎬飞球体育",
       "api": "csp_SportsFeiqiu",
       "detail": "",
@@ -1576,7 +1500,7 @@
         "compatible": false
       }
     },
-    "site_105": {
+    "site_100": {
       "name": "🎬瓜子体育",
       "api": "csp_SportsGuazi",
       "detail": "",
@@ -1589,7 +1513,7 @@
         "compatible": false
       }
     },
-    "site_106": {
+    "site_101": {
       "name": "🎬咖啡体育",
       "api": "csp_SportsKafei",
       "detail": "",
@@ -1602,7 +1526,7 @@
         "compatible": false
       }
     },
-    "site_107": {
+    "site_102": {
       "name": "🎬球通体育",
       "api": "csp_SportQiutong",
       "detail": "",
@@ -1641,7 +1565,7 @@
         "compatible": false
       }
     },
-    "site_110": {
+    "site_105": {
       "name": "🎬听友听书",
       "api": "csp_TingTingyou",
       "detail": "",
@@ -1654,7 +1578,7 @@
         "compatible": false
       }
     },
-    "site_111": {
+    "site_106": {
       "name": "🎬世界听书",
       "api": "./py/世界听书.py",
       "detail": "",
@@ -1667,7 +1591,7 @@
         "compatible": false
       }
     },
-    "site_112": {
+    "site_107": {
       "name": "🎬堇夏听书",
       "api": "https://m.ting15.com",
       "detail": "https://m.ting15.com",
@@ -1680,7 +1604,7 @@
         "compatible": false
       }
     },
-    "site_113": {
+    "site_108": {
       "name": "🎬博看听书",
       "api": "csp_TingBokan",
       "detail": "",
@@ -1693,7 +1617,7 @@
         "compatible": false
       }
     },
-    "site_114": {
+    "site_109": {
       "name": "🎬戏曲多多",
       "api": "csp_AppLY",
       "detail": "",
@@ -1706,7 +1630,7 @@
         "compatible": false
       }
     },
-    "site_115": {
+    "site_110": {
       "name": "🎬兔小贝儿童",
       "api": "csp_TuXiaoBei",
       "detail": "",
@@ -1719,7 +1643,7 @@
         "compatible": false
       }
     },
-    "site_116": {
+    "site_111": {
       "name": "🎬贝乐虎儿童",
       "api": "csp_BeiLeHu",
       "detail": "",
@@ -1732,7 +1656,7 @@
         "compatible": false
       }
     },
-    "site_117": {
+    "site_112": {
       "name": "🎬哔哩音乐",
       "api": "http://127.0.0.1:9978/file/TVBox/bili_cookie.txt",
       "detail": "http://127.0.0.1:9978",
@@ -1748,7 +1672,7 @@
         "compatible": false
       }
     },
-    "site_118": {
+    "site_113": {
       "name": "🎬哔哩听书",
       "api": "http://127.0.0.1:9978/file/TVBox/bili_cookie.txt",
       "detail": "http://127.0.0.1:9978",
@@ -1764,7 +1688,7 @@
         "compatible": false
       }
     },
-    "site_119": {
+    "site_114": {
       "name": "🎬哔哩相声",
       "api": "http://127.0.0.1:9978/file/TVBox/bili_cookie.txt",
       "detail": "http://127.0.0.1:9978",
@@ -1780,7 +1704,7 @@
         "compatible": false
       }
     },
-    "site_120": {
+    "site_115": {
       "name": "🎬哔哩小品",
       "api": "http://127.0.0.1:9978/file/TVBox/bili_cookie.txt",
       "detail": "http://127.0.0.1:9978",
@@ -1796,7 +1720,7 @@
         "compatible": false
       }
     },
-    "site_121": {
+    "site_116": {
       "name": "🎬哔哩戏曲",
       "api": "http://127.0.0.1:9978/file/TVBox/bili_cookie.txt",
       "detail": "http://127.0.0.1:9978",
@@ -1812,7 +1736,7 @@
         "compatible": false
       }
     },
-    "site_122": {
+    "site_117": {
       "name": "🎬少儿教育",
       "api": "http://127.0.0.1:9978/file/TVBox/bili_cookie.txt",
       "detail": "http://127.0.0.1:9978",
@@ -1828,7 +1752,7 @@
         "compatible": false
       }
     },
-    "site_123": {
+    "site_118": {
       "name": "🎬小学课堂",
       "api": "http://127.0.0.1:9978/file/TVBox/bili_cookie.txt",
       "detail": "http://127.0.0.1:9978",
@@ -1844,7 +1768,7 @@
         "compatible": false
       }
     },
-    "site_124": {
+    "site_119": {
       "name": "🎬初中课堂",
       "api": "http://127.0.0.1:9978/file/TVBox/bili_cookie.txt",
       "detail": "http://127.0.0.1:9978",
@@ -1860,7 +1784,7 @@
         "compatible": false
       }
     },
-    "site_125": {
+    "site_120": {
       "name": "🎬高中课堂",
       "api": "http://127.0.0.1:9978/file/TVBox/bili_cookie.txt",
       "detail": "http://127.0.0.1:9978",
@@ -1876,7 +1800,7 @@
         "compatible": false
       }
     },
-    "site_126": {
+    "site_121": {
       "name": "🎬急救教学",
       "api": "csp_FirstAid",
       "detail": "",
@@ -1889,7 +1813,7 @@
         "compatible": false
       }
     },
-    "site_127": {
+    "site_122": {
       "name": "🎬养生知识",
       "api": "csp_YST",
       "detail": "",
@@ -1902,7 +1826,7 @@
         "compatible": false
       }
     },
-    "site_128": {
+    "site_123": {
       "name": "🎬电影天堂",
       "api": "https://api.dyttcj.com/api.php/provide/vod",
       "detail": "https://api.dyttcj.com",
@@ -1928,7 +1852,7 @@
         "compatible": false
       }
     },
-    "site_130": {
+    "site_125": {
       "name": "🎬天涯",
       "api": "http://tyyszy.com/api.php/provide/vod",
       "detail": "http://tyyszy.com",
@@ -1941,7 +1865,7 @@
         "compatible": true
       }
     },
-    "site_131": {
+    "site_126": {
       "name": "🎬量子",
       "api": "https://lzzyapi.com/api.php/provide/vod",
       "detail": "https://lzzyapi.com",
@@ -1954,7 +1878,7 @@
         "compatible": true
       }
     },
-    "site_132": {
+    "site_127": {
       "name": "🎬非凡",
       "api": "http://ffzy.tv/api.php/provide/vod",
       "detail": "http://ffzy.tv",
@@ -1967,7 +1891,7 @@
         "compatible": true
       }
     },
-    "site_133": {
+    "site_128": {
       "name": "🎬索尼",
       "api": "https://suonizy.com/api.php/provide/vod",
       "detail": "https://suonizy.com",
@@ -1993,7 +1917,7 @@
         "compatible": true
       }
     },
-    "site_135": {
+    "site_130": {
       "name": "🎬极速",
       "api": "https://jszyapi.com/api.php/provide/vod",
       "detail": "https://jszyapi.com",
@@ -2006,7 +1930,7 @@
         "compatible": true
       }
     },
-    "site_136": {
+    "site_131": {
       "name": "🎬建安",
       "api": "http://154.219.117.232:9981/jacloudapi.php/provide/vod",
       "detail": "http://154.219.117.232:9981",
@@ -2019,7 +1943,7 @@
         "compatible": true
       }
     },
-    "site_137": {
+    "site_132": {
       "name": "🎬率率",
       "api": "https://suonizy.com/api.php/provide/vod",
       "detail": "https://suonizy.com",
@@ -2032,7 +1956,7 @@
         "compatible": true
       }
     },
-    "site_138": {
+    "site_133": {
       "name": "🎬百度",
       "api": "https://api.apibdzy.com/api.php/provide/vod",
       "detail": "https://api.apibdzy.com",
@@ -2045,7 +1969,7 @@
         "compatible": true
       }
     },
-    "site_139": {
+    "site_134": {
       "name": "🎬暴風",
       "api": "https://apibfzy.com/api.php/provide/vod",
       "detail": "https://apibfzy.com",
