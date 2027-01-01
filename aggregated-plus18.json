@@ -551,6 +551,11 @@
       "api": "https://taopianapi.com/cjapi/mc10/vod/json.html",
       "detail": "https://www.taopianzy.com/help.html"
     },
+    "www_tencentcloud_com_product_vod": {
+      "name": "🎬腾讯云VOD",
+      "api": "https://www.tencentcloud.com/product/vod",
+      "detail": "https://www.tencentcloud.com/product/vod"
+    },
     "subocj_com_provide_vod": {
       "name": "🎬速播资源",
       "api": "https://subocj.com/api.php/provide/vod",
@@ -570,11 +575,6 @@
       "name": "🎬🔅樱花资源ᴴ",
       "api": "https://yhzy.cc/api.php/provide/vod",
       "detail": "https://yhzy.cc"
-    },
-    "www_ckzy1_com_provide_vod": {
-      "name": "🔞CK资源",
-      "api": "https://www.ckzy1.com/api.php/provide/vod",
-      "detail": "https://www.ckzy1.com"
     },
     "slapibf_com_provide_vod": {
       "name": "🔞森林资源",
